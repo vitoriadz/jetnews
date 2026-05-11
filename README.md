@@ -1,3 +1,3 @@
 # Accessibility in Jetpack Compose Codelab
 
-Esse projeto contém o código do Codelab de Acessibilidade a seguir [Accessibility in Jetpack Compose Codelab](https://developer.android.com/codelabs/jetpack-compose-accessibility) com uma pequena modificação feita para incluir Internacionalização em PT_BR
+Este repositório contém a **versão final e completa** do codelab [Accessibility in Jetpack Compose](https://developer.android.com/codelabs/jetpack-compose-accessibility), com uma pequena modificação feita para incluir Internacionalização em PT_BR.
